@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <defs>
+    <linearGradient id="cardBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#282A30" />
+      <stop offset="100%" stop-color="#16171B" />
+    </linearGradient>
+    <linearGradient id="lightHalf" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="100%" stop-color="#E4E4DE" />
+    </linearGradient>
+  </defs>
+  <rect width="128" height="128" rx="28" fill="url(#cardBg)" />
+  <rect x="2" y="2" width="124" height="124" rx="26" fill="none" stroke="#FFFFFF" stroke-opacity="0.12" stroke-width="2" />
+  <circle cx="64" cy="64" r="36" fill="url(#lightHalf)" stroke="#121215" stroke-width="5" />
+  <path d="M64 28 A36 36 0 0 0 64 100 Z" fill="#121215" />
+  <circle cx="64" cy="64" r="38.5" fill="none" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="1.5" />
+</svg>

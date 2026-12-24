@@ -1,0 +1,26 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+
+# Node
+node_modules/
+
+# Secrets & credentials (NEVER commit)
+.env
+.env.*
+*.secret
+*.key
+*.pem
+*token*
+*credential*
+secrets/
+
+# OS / Editor noise
+.DS_Store
+Thumbs.db
+desktop.ini
+*.tmp
+*.bak

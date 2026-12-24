@@ -1,0 +1,40 @@
+{
+  "id": "obsidian-clean",
+  "label": "Obsidian Clean",
+  "mode": "dark",
+  "seeds": {
+    "background": "#26282E",
+    "foreground": "#F4F4F5",
+    "primary": "#3B82F6",
+    "primaryForeground": "#FFFFFF",
+    "codeForeground": "#E4E4E7",
+    "sidebar": "#1E2024",
+    "card": "#2E3138",
+    "border": "#3E434D",
+    "cardBorder": "#4B525E",
+    "link": "#3B82F6",
+    "success": "#4ADE80",
+    "warning": "#FBBF24",
+    "error": "#F87171"
+  },
+  "syntax": {
+    "comment": "#71717A",
+    "punctuation": "#A1A1AA",
+    "property": "#E4E4E7",
+    "deleted": "#F87171",
+    "inserted": "#4ADE80",
+    "tag": "#FFFFFF",
+    "constant": "#E4E4E7",
+    "number": "#E4E4E7",
+    "string": "#D4D4D8",
+    "attrName": "#A1A1AA",
+    "builtin": "#FFFFFF",
+    "operator": "#A1A1AA",
+    "variable": "#F4F4F5",
+    "attrValue": "#D4D4D8",
+    "keyword": "#FFFFFF",
+    "function": "#F4F4F5",
+    "className": "#FFFFFF",
+    "regex": "#D4D4D8"
+  }
+}

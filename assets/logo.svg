@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-labelledby="title desc">
+  <title id="title">Agent Skills Kit</title>
+  <desc id="desc">Three stacked skill cards with a four-point spark.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1f2937"/>
+      <stop offset="1" stop-color="#0b1220"/>
+    </linearGradient>
+  </defs>
+  <rect x="8" y="8" width="240" height="240" rx="52" fill="url(#bg)"/>
+  <rect x="52" y="132" width="152" height="64" rx="14" fill="#e5e7eb" opacity="0.55"/>
+  <rect x="52" y="100" width="152" height="64" rx="14" fill="#f9fafb" opacity="0.8"/>
+  <rect x="52" y="68" width="152" height="64" rx="14" fill="#ffffff"/>
+  <rect x="74" y="88" width="54" height="10" rx="5" fill="#1f2937"/>
+  <rect x="74" y="106" width="84" height="8" rx="4" fill="#9ca3af"/>
+  <path d="M176 62l8.5 19.5L204 90l-19.5 8.5L176 118l-8.5-19.5L148 90l19.5-8.5z" fill="#f59e0b" stroke="#0b1220" stroke-width="5" stroke-linejoin="round"/>
+</svg>

@@ -1,0 +1,34 @@
+{
+  "id": "e-ink",
+  "label": "E-Ink Paper",
+  "mode": "light",
+  "seeds": {
+    "background": "#EAEAE4",
+    "foreground": "#141414",
+    "primary": "#1F1F1F",
+    "primaryForeground": "#F4F4F0",
+    "codeForeground": "#2B2B2B",
+    "sidebar": "#F4F4F0",
+    "card": "#FAFAF7",
+    "border": "#C8C8C0",
+    "cardBorder": "#D4D4CC",
+    "link": "#3B82F6",
+    "success": "#2E5A36",
+    "warning": "#7A5612",
+    "error": "#8C2323"
+  },
+  "syntax": {
+    "comment": "#666660",
+    "punctuation": "#40403C",
+    "property": "#262626",
+    "deleted": "#8C2323",
+    "inserted": "#2E5A36",
+    "tag": "#1F1F1F",
+    "constant": "#4A4A44",
+    "number": "#4A4A44",
+    "string": "#2E5A36",
+    "keyword": "#141414",
+    "function": "#333330",
+    "className": "#1F1F1F"
+  }
+}

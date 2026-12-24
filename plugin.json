@@ -1,0 +1,15 @@
+{
+  "name": "agy-skill-bh",
+  "displayName": "Agent Skill-ByHeu",
+  "version": "1.0.0",
+  "description": "11 agent skills (engineering workflows, UI/design, and Vietnamese document tooling) bundled with 5 always-on workspace rules for output location, black-and-white document formatting, safe deletion, and multi-agent coding/document workflows.",
+  "logo": "assets/logo.svg",
+  "author": {
+    "name": "ByHeu (Local)"
+  },
+  "suggestedPrompts": [
+    "Review this diff for quality, security, and simplification before I merge",
+    "Design a scalable schema for an e-commerce database with indexes and migrations",
+    "Format this report as .docx in strict black-and-white Times New Roman 13pt"
+  ]
+}
