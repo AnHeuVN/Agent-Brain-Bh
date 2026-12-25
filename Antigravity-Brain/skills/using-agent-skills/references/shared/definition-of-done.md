@@ -32,7 +32,7 @@ Apply this to every change before declaring it done.
 - [ ] Changes are scoped to the task; no unrelated refactors snuck in
 - [ ] Linting and formatting pass
 
-The depth behind these items lives in `code-review-bh` (the five-axis review, Ponytail minimalism, and behavior-preserving simplification).
+The depth behind these items lives in `clean-code-bh` (the five-axis review, Ponytail minimalism, and behavior-preserving simplification).
 
 ### Integration
 - [ ] Change works with the rest of the system, not just in isolation
