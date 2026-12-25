@@ -23,7 +23,7 @@ Tài liệu mô tả môi trường chuẩn trên máy chính để Antigravity 
 
 | Plugin | Phiên bản | Nguồn / Ghi chú |
 | :--- | :--- | :--- |
-| `agy-skill-bh` | `1.0.0` | Local bundle chứa 11 skills và 5 rules (bản mới nhất của skills và rules đã được sao lưu trực tiếp trong repo `Agy-Brain-Bh` này). |
+| `agy-skill-bh` | `1.0.0` | Local bundle chứa 11 skills và 5 rules (bản mới nhất của skills và rules đã được sao lưu trực tiếp trong repo `Agent-Brain-Bh` này). |
 | `agy-fast` | `0.3.5` | https://github.com/INK-Q/agy-fast (MCP server `agy-fast_fast` tối ưu batch search, outline, read_slices, apply_edits, run_checks). |
 | `agy-powertools` | `2.20.7` | Plugin mở rộng tiện ích Antigravity. |
 | `chrome-devtools-plugin` | `1.14.0` | https://github.com/ChromeDevTools/chrome-devtools-mcp (debug web, a11y, LCP, cookies, memory). |

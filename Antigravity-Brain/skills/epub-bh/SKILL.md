@@ -73,5 +73,5 @@ description: "All-in-one EPUB processing engine with 3 modes: (1) Translate CN/E
 
 ## 5. Reference Sources & Auto-Update
 
-- **Canonical Repo:** `https://github.com/AnHeuVn/Agy-Brain-Bh/tree/main/skills/epub-bh`
+- **Canonical Repo:** `https://github.com/AnHeuVn/Agent-Brain-Bh/tree/main/Antigravity-Brain/skills/epub-bh`
 - **Local Scripts:** `scripts/epub_audit.py`, `scripts/pack_final_epub.py`

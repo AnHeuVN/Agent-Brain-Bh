@@ -1,4 +1,4 @@
-# Agy-Brain-Bh
+# Agent-Brain-Bh
 
 Repository lưu trữ tập trung toàn bộ **hồ sơ làm việc**, **rules**, **skills** (`agy-skill-bh` / **Agent Skill-ByHeu**) và **themes** (**Theme-ByHeu**) để bất kỳ bản Antigravity nào trên máy mới đọc vào cũng hiểu đúng phong cách và hỗ trợ bạn ngay lập tức.
 
@@ -25,7 +25,7 @@ Repository lưu trữ tập trung toàn bộ **hồ sơ làm việc**, **rules**
 
 1. Clone repo về máy:
    ```powershell
-   git clone https://github.com/AnHeuVN/Agy-Brain-Bh.git "$env:USERPROFILE\Downloads\Agy-Brain-Bh"
+   git clone https://github.com/AnHeuVN/Agent-Brain-Bh.git "$env:USERPROFILE\Downloads\Agent-Brain-Bh"
    ```
 2. Mở Antigravity và dán prompt trong `templates/BOOTSTRAP_PROMPT.md`.
 
@@ -38,7 +38,7 @@ Set-ExecutionPolicy -Scope Process Bypass
 
 Script sẽ tự backup các rule/skill cũ (nếu có) vào `%USERPROFILE%\.gemini\config\backup-agy-brain-<timestamp>\`, sau đó copy toàn bộ `rules/` và `skills/` từ repo vào `%USERPROFILE%\.gemini\config\`.
 
-## Cách cập nhật Agy-Brain-Bh sau khi thay đổi rule/skill
+## Cách cập nhật Agent-Brain-Bh sau khi thay đổi rule/skill
 
 ```powershell
 .\scripts\sync-from-local.ps1

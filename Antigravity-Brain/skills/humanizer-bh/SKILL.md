@@ -80,4 +80,4 @@ Read ONLY the reference file(s) needed for the selected mode. All paths are rela
 - **Academic-Humanizer (junbolian):** https://github.com/junbolian/Academic-Humanizer - Academic thesis/paper humanizer with strict bundle-check preserving numbers, equations, citations, and theorems.
 - **humanize (ccf):** https://github.com/ccf/humanize - Stylometry-grounded audit checklist tracking nominalization and participial patterns with a dependency-free checker.
 - **humanize (kimhons):** https://github.com/kimhons/humanize - Anti-slop scorer and domain-aware hooks extending `blader/humanizer` across sessions.
-- **Agy-Brain-Bh (Master Repo):** https://github.com/AnHeuVn/Agy-Brain-Bh/tree/main/skills/humanizer-bh - Canonical Vietnamese-adapted distribution of `humanizer-bh`.
+- **Agent-Brain-Bh (Master Repo):** https://github.com/AnHeuVn/Agent-Brain-Bh/tree/main/Antigravity-Brain/skills/humanizer-bh - Canonical Vietnamese-adapted distribution of `humanizer-bh`.

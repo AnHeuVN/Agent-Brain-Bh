@@ -142,4 +142,4 @@ See `references/code-simplification.md` for full pattern tables and TypeScript/P
 - **ponytail (`DietrichGebert/ponytail`):** https://github.com/DietrichGebert/ponytail - Lazy-senior minimalism modes (`lite`/`full`/`ultra`), `ponytail-review` lens, and strict safety guardrails.
 - **agent-skills (`addyosmani/agent-skills`):** https://github.com/addyosmani/agent-skills/tree/main/skills/code-review-and-quality - Five-axis review, change sizing, structural remedies, and dependency discipline.
 - **Claude Code Simplifier (`anthropics/claude-plugins-official`):** https://github.com/anthropics/claude-plugins-official/blob/main/plugins/code-simplifier/agents/code-simplifier.md - Behavior-preserving code simplification workflow.
-- **Agy-Brain-Bh (Master Repo):** https://github.com/AnHeuVn/Agy-Brain-Bh/tree/main/skills/code-review-bh - Canonical consolidated distribution of `code-review-bh`.
+- **Agent-Brain-Bh (Master Repo):** https://github.com/AnHeuVn/Agent-Brain-Bh/tree/main/Antigravity-Brain/skills/code-review-bh - Canonical consolidated distribution of `code-review-bh`.

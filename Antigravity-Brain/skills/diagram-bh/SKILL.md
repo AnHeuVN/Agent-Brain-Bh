@@ -126,9 +126,9 @@ This skill consolidates and synthesizes best practices from the following upstre
 5. **drawio-mcp (Official draw.io):** (`https://github.com/jgraph/drawio-mcp`) — Official draw.io XML skill, Mermaid-to-draw.io conversion, and ELK auto-layout.
 6. **excalidraw-skill (`robonuggets`):** (`https://github.com/robonuggets/excalidraw-skill`) — Live Excalidraw whiteboard drawing with visual layout self-inspection.
 7. **agent-mermaid-skill (`WYXNICK`):** (`https://github.com/WYXNICK/agent-mermaid-skill`) — Syntax guidelines for Mermaid C4, sequence, class, and ERD diagrams.
-8. **Agy-Brain-Bh (Master Repo)** (`https://github.com/AnHeuVn/Agy-Brain-Bh/tree/main/skills/diagram-bh`) — Canonical Vietnamese-adapted distribution of `diagram-bh`.
+8. **Agent-Brain-Bh (Master Repo)** (`https://github.com/AnHeuVn/Agent-Brain-Bh/tree/main/Antigravity-Brain/skills/diagram-bh`) — Canonical Vietnamese-adapted distribution of `diagram-bh`.
 
 ### When the user asks *"có bản cập nhật chưa"* or *"update skill diagram-bh"*:
-1. Use `search_web` to check the latest commits/releases across the upstream repositories above (and `AnHeuVn/Agy-Brain-Bh`).
+1. Use `search_web` to check the latest commits/releases across the upstream repositories above (and `AnHeuVn/Agent-Brain-Bh`).
 2. Compare new diagram types, layout rules, XML recipes, or themes against this `SKILL.md`.
-3. Summarize the new improvements in **Vietnamese** for the user, update `diagram-bh/SKILL.md` locally, and push to `AnHeuVn/Agy-Brain-Bh` (`skills/diagram-bh/SKILL.md`) if requested.
+3. Summarize the new improvements in **Vietnamese** for the user, update `diagram-bh/SKILL.md` locally, and push to `AnHeuVn/Agent-Brain-Bh` (`skills/diagram-bh/SKILL.md`) if requested.
