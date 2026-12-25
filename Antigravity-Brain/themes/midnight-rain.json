@@ -1,0 +1,57 @@
+{
+  "id": "midnight-rain",
+  "label": "Midnight Rain",
+  "mode": "dark",
+  "seeds": {
+    "background": "#101010",
+    "foreground": "#E8E8E8",
+    "primary": "#C0C0C0",
+    "primaryForeground": "#101010",
+    "codeForeground": "#D4D4D4",
+    "sidebar": "#161616e6",
+    "card": "#1E1E1Ed9",
+    "homeGlow": "#C0C0C018",
+    "border": "#2E2E2E",
+    "cardBorder": "#2E2E2E",
+    "link": "#6CB4EE",
+    "success": "#969696",
+    "warning": "#BDBDBD",
+    "error": "#C48B8B",
+    "sidebarStrong": "#161616",
+    "cardStrong": "#1E1E1E",
+    "borderStrong": "#3F3F3F",
+    "cardBorderStrong": "#3F3F3F"
+  },
+  "syntax": {
+    "comment": "#8C8C8C",
+    "punctuation": "#9E9E9E",
+    "property": "#B0B0B0",
+    "deleted": "#C48B8B",
+    "inserted": "#9EA8A0",
+    "tag": "#C0C0C0",
+    "constant": "#C4B395",
+    "number": "#C4B395",
+    "string": "#A6ACA7",
+    "attrName": "#C6C6C6",
+    "builtin": "#B0B0B0",
+    "operator": "#9E9E9E",
+    "variable": "#E8E8E8",
+    "attrValue": "#A6ACA7",
+    "keyword": "#D4D4D4",
+    "function": "#E2E2E2",
+    "className": "#C9BFA9",
+    "regex": "#9EA8A0"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/midnight-rain-home-v3.webp",
+      "rendering": "auto",
+      "opacity": 0.92
+    },
+    "chat": {
+      "src": "assets/midnight-rain-chat-v3.webp",
+      "rendering": "auto",
+      "opacity": 0.55
+    }
+  }
+}
